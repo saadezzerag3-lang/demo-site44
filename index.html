@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Rental Demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        body { font-family: Arial, sans-serif; }
+        .hero { background: url('https://source.unsplash.com/1600x600/?car,rental') center/cover no-repeat; color: white; height: 600px; display: flex; align-items: center; justify-content: center; text-align: center; }
+        .hero h1 { font-size: 3rem; font-weight: bold; }
+        .booking-form { background: rgba(0,0,0,0.6); padding: 20px; border-radius: 10px; }
+        .fleet img { width: 100%; border-radius: 10px; }
+        .offers { background: #f8f9fa; padding: 50px 0; }
+        footer { background: #222; color: white; padding: 20px 0; }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#">CarRental</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">الرئيسية</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">تأجير السيارات</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">العروض</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">اتصل بنا</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="booking-form text-center">
+    <h1>استأجر سيارتك الآن</h1>
+    <form class="row g-2 justify-content-center">
+      <div class="col-md-3">
+        <input type="text" class="form-control" placeholder="مكان الاستلام">
+      </div>
+      <div class="col-md-3">
+        <input type="text" class="form-control" placeholder="مكان التسليم">
+      </div>
+      <div class="col-md-2">
+        <input type="date" class="form-control">
+      </div>
+      <div class="col-md-2">
+        <input type="date" class="form-control">
+      </div>
+      <div class="col-md-2">
+        <select class="form-select">
+          <option selected>نوع السيارة</option>
+          <option value="1">سيدان</option>
+          <option value="2">SUV</option>
+          <option value="3">هاتشباك</option>
+        </select>
+      </div>
+      <div class="col-md-2">
+        <button class="btn btn-warning w-100">احجز الآن</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- Fleet Section -->
+<section class="container my-5 fleet">
+  <h2 class="text-center mb-4">أسطول السيارات</h2>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://source.unsplash.com/400x300/?car,sedan" class="card-img-top" alt="Car 1">
+        <div class="card-body text-center">
+          <h5 class="card-title">سيارة سيدان</h5>
+          <p class="card-text">100$ / يوم</p>
+          <a href="#" class="btn btn-primary">احجز الآن</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://source.unsplash.com/400x300/?car,suv" class="card-img-top" alt="Car 2">
+        <div class="card-body text-center">
+          <h5 class="card-title">سيارة SUV</h5>
+          <p class="card-text">150$ / يوم</p>
+          <a href="#" class="btn btn-primary">احجز الآن</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://source.unsplash.com/400x300/?car,hatchback" class="card-img-top" alt="Car 3">
+        <div class="card-body text-center">
+          <h5 class="card-title">هاتشباك</h5>
+          <p class="card-text">80$ / يوم</p>
+          <a href="#" class="btn btn-primary">احجز الآن</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Offers Section -->
+<section class="offers text-center">
+  <h2>عروض خاصة لهذا الشهر</h2>
+  <p>خصومات حتى 20% على جميع السيارات!</p>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container text-center">
+    <p>&copy; 2025 CarRental. جميع الحقوق محفوظة.</p>
+    <p>
+      <a href="#" class="text-white me-2"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" class="text-white me-2"><i class="fab fa-twitter"></i></a>
+      <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+    </p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
